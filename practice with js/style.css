@@ -1,0 +1,37 @@
+*{
+   
+    margin: 0px;
+    padding: 0px;
+}
+.store_ite{
+    max-height: 40%;
+    display: flex;
+}
+.box{
+    border: transparent 2px;
+    border-radius: 10px;
+    text-align: center;
+    align-items: center;
+    min-height: 30px;
+}
+
+.box1{
+    min-width:100px;
+    
+    background-color: rgb(103, 228, 103);
+}
+.box2{
+    background-color: aliceblue;
+    min-width: 250px;
+    border: solid black 2px;
+}
+.box3{
+    background-color: rgb(103, 228, 103);
+    min-width:150px;
+}
+.addtobag{
+ 
+    padding-left: 0.5rem;
+    padding-right: 0.8rem;
+    margin: 0.85rem;
+}

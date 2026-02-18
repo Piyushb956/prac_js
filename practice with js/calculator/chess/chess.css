@@ -1,0 +1,67 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 1rem;
+    background-color:rgb(220, 241, 249) 
+}
+#chess_board{
+    display: grid;
+    grid-template-columns: repeat(8,60px);
+    grid-template-rows: repeat(8,60px);
+    width: 480px;
+    height: 480px;
+    border: 2px solid black;
+   
+    margin-bottom: 1rem;
+}
+.box {
+  animation: zoomIn 1s ease;
+}
+
+@keyframes zoomIn {
+  from { transform: scale(0); opacity: 0; }
+  to   { transform: scale(1); opacity: 1; }
+}
+
+.box{
+    height:100%;
+    width: 100%;
+    border:transparent 2px  ;
+    text-align: center;
+    font-size: 40px;
+    
+}
+.box:hover{
+  transform: scale(1.2);
+  transition: transform 0.2s ease;
+  cursor: pointer;
+}
+
+/* flip colors every 8 squares (each row) */
+.box:nth-child(16n+1),
+.box:nth-child(16n+3),
+.box:nth-child(16n+5),
+.box:nth-child(16n+7),
+.box:nth-child(16n+10),
+.box:nth-child(16n+12),
+.box:nth-child(16n+14),
+.box:nth-child(16n+16) {
+  background: #936129;
+}
+
+.box:nth-child(16n+2),
+.box:nth-child(16n+4),
+.box:nth-child(16n+6),
+.box:nth-child(16n+8),
+.box:nth-child(16n+9),
+.box:nth-child(16n+11),
+.box:nth-child(16n+13),
+.box:nth-child(16n+15) {
+  background: #c79a75;
+}
+

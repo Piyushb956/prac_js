@@ -1,0 +1,39 @@
+.outerbox{
+    margin-top: 60px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+.cal{
+    border: solid black 2px;
+    border-radius: 5px;
+    width: 200px;
+    background-color: cadetblue;
+    
+}
+.dis{
+   margin: 10px;
+   width: 85%;
+   font-size: 25px;
+   background-color: rgb(10, 57, 81);
+   color: azure;
+}
+button:hover {
+  background-color: #555;
+}
+button:active {
+  transform: scale(0.95);
+}
+.button_container{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    
+}
+button{
+    width: 45px;
+    height: 45px;
+    margin: 3px;
+    background-color: dimgrey;
+}

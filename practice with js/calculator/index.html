@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator</title>
+    <link rel="stylesheet" href="calculator.css">
+</head>
+<body>
+  <div class="outerbox">  
+    <div class="cal">
+        <input type="text" class="dis" readonly>
+      <div class="button_container">
+        <button
+        onclick="
+        current_display = '';
+        document.querySelector('.dis').value=current_display; ">
+        c</button>
+
+        <button 
+        onclick="current_display+='1';
+        document.querySelector('.dis').value=current_display; ">
+        1</button>
+        
+        <button
+        onclick="current_display+='+';
+        document.querySelector('.dis').value=current_display; ">
+        +</button>
+
+        <button
+        onclick="current_display+='2';
+        document.querySelector('.dis').value=current_display; ">2</button>
+        <button
+        onclick="current_display+='3';
+        document.querySelector('.dis').value=current_display; ">3</button>
+
+       <button
+        onclick="current_display+='-';
+        document.querySelector('.dis').value=current_display; ">-</button>
+
+        <button
+        onclick="current_display+='4';
+        document.querySelector('.dis').value=current_display; "
+        >4</button>
+
+       
+
+        <button
+        onclick="current_display+='5';
+        document.querySelector('.dis').value=current_display; ">5</button>
+
+        <button
+        onclick="current_display+='*';
+        document.querySelector('.dis').value=current_display; "
+        >*</button>
+
+
+        <button
+        onclick="current_display+='6';
+        document.querySelector('.dis').value=current_display; "
+        >6</button>
+        
+        
+
+        <button
+        onclick="current_display+='7';
+        document.querySelector('.dis').value=current_display; ">7</button>
+
+        <button
+        onclick="current_display+='/';
+        document.querySelector('.dis').value=current_display; ">/</button>
+
+        <button
+        onclick="current_display+='8';
+        document.querySelector('.dis').value=current_display; "
+        >8</button>
+        
+    
+        <button
+        onclick="current_display+='9';
+        document.querySelector('.dis').value=current_display; ">9</button>
+
+        <button
+        onclick="
+        current_display = eval(current_display);
+        document.querySelector('.dis').value=current_display; ">=</button>
+
+        <button
+        onclick="current_display+='0';
+        document.querySelector('.dis').value=current_display; ">0</button>
+
+        <button
+        onclick="current_display+='.';
+        document.querySelector('.dis').value=current_display; ">.</button>
+        
+      </div>
+
+    </div>
+
+</div>
+    <script>
+        let current_display='';
+        document.querySelector('.dis').value=current_display;
+    </script>
+</body>
+</html>
